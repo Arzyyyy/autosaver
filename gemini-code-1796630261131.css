@@ -1,0 +1,60 @@
+#rmc-settings-container .rmc-grid-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+#rmc-settings-container .rmc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#rmc-settings-container .rmc-field label {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+#rmc-settings-container .rmc-actions-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+#rmc-settings-container #rmc_compile_now {
+    width: auto;
+    padding: 6px 12px;
+    margin: 0;
+}
+
+#rmc-settings-container #rmc_compile_now.rmc-loading i {
+    animation: rmc-pulse 1s infinite ease-in-out;
+}
+
+#rmc-settings-container .rmc-counter {
+    font-size: 0.85em;
+    opacity: 0.8;
+}
+
+#rmc-settings-container .rmc-summary-block {
+    margin-top: 6px;
+}
+
+#rmc-settings-container #rmc_summary {
+    font-size: 0.9em;
+    line-height: 1.4;
+    resize: vertical;
+}
+
+@keyframes rmc-pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.35;
+    }
+}
